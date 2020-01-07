@@ -15,6 +15,8 @@ Android
 ## Diagrama Gantt:
 ![Gantt](https://user-images.githubusercontent.com/56350280/71923653-2b53f780-3196-11ea-86c3-e4785cc9b373.png)
 ## Diagrama arhitecturală:
+![diagrama_ar](https://user-images.githubusercontent.com/56350280/71927197-9fde6480-319d-11ea-8f2d-1df8abbbc87e.jpeg)
+
 
 ## Coding style:
 
