@@ -12,6 +12,7 @@ Proiectul urmărește dezvoltarea unei program software care să primească o po
 ## Tehnologii folosite:
 
 Android 
+## Diagrama Gantt:
 
 ## Diagrama arhitecturala:
 
