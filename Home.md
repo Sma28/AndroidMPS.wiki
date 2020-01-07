@@ -13,8 +13,8 @@ Proiectul urmărește dezvoltarea unei program software care să primească o po
 
 Android 
 ## Diagrama Gantt:
-
-## Diagrama arhitecturala:
+![Gantt](https://user-images.githubusercontent.com/56350280/71923653-2b53f780-3196-11ea-86c3-e4785cc9b373.png)
+## Diagrama arhitecturală:
 
 ## Coding style:
 
